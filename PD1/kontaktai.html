@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="lt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Rokas Vaičikauskis">
+  <meta name="description" content="Susisiekite">
+  <meta name="robots" content="index, follow">
+  <title>Kontaktai</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="branding">
+        <div>
+          <strong>Rokas Vaičikauskis</strong> — PD1 Kontaktai
+        </div>
+      </div>
+      <nav aria-label="Pagrindinis meniu">
+        <ul>
+          <li><a href="namai.html">Namai</a></li>
+          <li><a href="apie.html">Apie</a></li>
+          <li><a href="galerija.html">Galerija</a></li>
+          <li><a href="kontaktai.html" aria-current="page">Kontaktai</a></li>
+          <li><a href="turinys.html">Turinys</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="card">
+        <h1>Susisiekite</h1>
+        <p>Elektroninis paštas: <a href="mailto:rokas123@gmail.com">rokas123@gmail.com</a></p>
+
+        <form action="#" method="get">
+          <fieldset>
+            <legend>Jūsų informacija</legend>
+            <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 12px;">
+              <label>
+                Vardas
+                <input type="text" name="vardas" placeholder="Įveskite vardą" required>
+              </label>
+              <label>
+                El. paštas
+                <input type="email" name="email" placeholder="vardas@pavyzdys.lt" required>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Žinutė</legend>
+            <label>
+              Tema
+              <select name="tema">
+                <option value="klausimas">Klausimas</option>
+                <option value="atsiliepimas">Atsiliepimas</option>
+                <option value="kita">Kita</option>
+              </select>
+            </label>
+            <label>
+              Tekstas
+              <textarea name="tekstas" rows="5" placeholder="Parašykite žinutę..."></textarea>
+            </label>
+            <label>
+              Pridėti failą
+              <input type="file" name="failas" accept=".pdf,.png,.jpg">
+            </label>
+          </fieldset>
+
+          <div>
+            <button class="btn" type="submit">Siųsti (simuliacinis)</button>
+            <button class="btn" type="reset">Išvalyti</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year">2025</span> Rokas Vaičikauskis</p>
+      <p><a href="namai.html">Grįžti į pagrindinį</a> • <a href="mailto:rokas123@gmail.com">rokas123@gmail.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>
+
+
